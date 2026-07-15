@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+temp/
+tmp/
+
+# Machine-learning datasets and large files
+dataset/
+datasets/
+data/
+uploads/
+outputs/
+weights/
+checkpoints/
+*.pth
+*.pt
+*.h5
+*.ckpt
+
+# Node.js, if used
+node_modules/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3

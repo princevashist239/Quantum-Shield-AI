@@ -1,0 +1,39 @@
+/* --- DRAG & DROP ACTIVE STATE --- */
+        .upload-zone.drag-active {
+            border-color: var(--neon-pink);
+            background: rgba(255, 0, 127, 0.08);
+            box-shadow: inset 0 0 40px rgba(255, 0, 127, 0.2);
+            transform: scale(1.02);
+        }
+
+        /* --- ACCESSIBILITY / FOCUS STATES --- */
+        .menu-item:focus-visible, .btn:focus-visible, .upload-zone:focus-visible {
+            outline: 2px solid var(--neon-blue);
+            outline-offset: 4px;
+        }
+
+        /* --- RESPONSIVE MOBILE FIXES --- */
+        @media (max-width: 1024px) {
+            .dashboard-container { grid-template-columns: 1fr; }
+            .sidebar-panel {
+                position: relative; top: 0; padding: 15px;
+                overflow-x: auto; margin-bottom: 20px;
+            }
+            .sidebar-menu { flex-direction: row; width: max-content; }
+            .menu-item { border-left: none; border-bottom: 3px solid transparent; }
+            .menu-item.active {
+                border-left: none; border-bottom: 3px solid var(--neon-blue);
+                background: linear-gradient(0deg, rgba(0, 242, 254, 0.15) 0%, transparent 100%);
+            }
+            .hud-grid { grid-template-columns: 1fr; gap: 20px; }
+            .hud-title { text-align: left; }
+        }
+
+        @media (max-width: 768px) {
+            .grid-2x2 { grid-template-columns: 1fr; }
+            .radar-section { transform: scale(0.65); margin: -40px 0; }
+            header { flex-direction: column; gap: 20px; padding: 20px; }
+            .header-actions { width: 100%; justify-content: space-evenly; }
+            .app-wrapper { padding: 20px 10px; }
+            .upload-zone { padding: 40px 15px; }
+        }
