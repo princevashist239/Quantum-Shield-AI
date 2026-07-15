@@ -1,45 +1,121 @@
+# ==========================
 # Python
+# ==========================
 __pycache__/
 *.py[cod]
+*.pyo
 *.pyd
+*.so
+
+# Virtual Environment
 venv/
-.venv/
 env/
+.venv/
 
-# Environment variables and secrets
+# Python Cache
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# ==========================
+# Environment Variables
+# ==========================
 .env
-*.env
 
-# IDE
+# ==========================
+# VS Code / IDE
+# ==========================
 .vscode/
 .idea/
+*.swp
 
-# Operating system
+# ==========================
+# Operating System
+# ==========================
 .DS_Store
 Thumbs.db
 
-# Temporary files
+# ==========================
+# Logs
+# ==========================
+logs/
 *.log
+
+# ==========================
+# Temporary Files
+# ==========================
 temp/
 tmp/
+*.tmp
 
-# Machine-learning datasets and large files
+# ==========================
+# Uploads & Outputs
+# ==========================
+uploads/*
+outputs/*
+!outputs/.gitkeep
+
+# ==========================
+# AI Models & Checkpoints
+# ==========================
+weights/*
+checkpoints/*
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.h5
+*.keras
+*.tflite
+
+# Keep folder structure
+!weights/.gitkeep
+!checkpoints/.gitkeep
+
+# ==========================
+# Database
+# ==========================
+deepshield.db
+*.sqlite3
+*.db
+
+# ==========================
+# Dataset
+# ==========================
 dataset/
 datasets/
 data/
-uploads/
-outputs/
-weights/
-checkpoints/
-*.pth
-*.pt
-*.h5
-*.ckpt
 
-# Node.js, if used
+# ==========================
+# Node Modules (Frontend)
+# ==========================
 node_modules/
 
-# Database
-*.db
-*.sqlite
-*.sqlite3
+# Build files
+dist/
+build/
+
+# ==========================
+# Reports
+# ==========================
+*.pdf
+
+# ==========================
+# Jupyter Notebook
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# Coverage
+# ==========================
+.coverage
+coverage.xml
+htmlcov/
+
+# ==========================
+# Miscellaneous
+# ==========================
+*.bak
+*.old
+*.zip
+*.rar
